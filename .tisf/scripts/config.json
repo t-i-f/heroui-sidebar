@@ -1,0 +1,72 @@
+{
+  "routes": [
+    {
+      "key": "home",
+      "href": "",
+      "icon": "solar:home-linear",
+      "title": "Home",
+      "subtitle": "Lorem Ipsum is simply dummy text of the printing and typesetting industry.",
+      "tabs": [
+        {
+          "key": "one",
+          "href": "/",
+          "title": "One"
+        },
+        {
+          "key": "two",
+          "href": "/two",
+          "title": "Two"
+        },
+        {
+          "key": "three",
+          "href": "/three",
+          "title": "Three"
+        },
+        {
+          "key": "four",
+          "href": "/four",
+          "title": "Four"
+        },
+        {
+          "key": "five",
+          "href": "/five",
+          "title": "Five"
+        }
+      ]
+    },
+    {
+      "key": "example",
+      "href": "/example",
+      "icon": "solar:shield-user-linear",
+      "title": "Example",
+      "subtitle": "There is no one who loves pain itself, who seeks after it and wants to have it, simply because it is pain.",
+      "tabs": [
+        {
+          "key": "six",
+          "href": "",
+          "title": "Six"
+        },
+        {
+          "key": "seven",
+          "href": "/seven",
+          "title": "Seven"
+        },
+        {
+          "key": "eight",
+          "href": "/eight",
+          "title": "Eight"
+        },
+        {
+          "key": "nine",
+          "href": "/nine",
+          "title": "Nine"
+        },
+        {
+          "key": "ten",
+          "href": "/ten",
+          "title": "Ten"
+        }
+      ]
+    }
+  ]
+}
